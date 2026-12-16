@@ -1,0 +1,12 @@
+{
+ "version":"2.0.0",
+ "tasks":[{
+  "label":"Summit: Build and run FR255",
+  "type":"shell",
+  "command":"powershell",
+  "args":["-NoProfile","-ExecutionPolicy","Bypass","-File","${workspaceFolder}/scripts/run.ps1"],
+  "options":{"cwd":"${workspaceFolder}"},
+  "group":{"kind":"build","isDefault":true},
+  "problemMatcher":[]
+ }]
+}

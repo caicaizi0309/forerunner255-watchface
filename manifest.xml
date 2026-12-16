@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+ <iq:application id="c013ab8e54da4476b5e2f8ba6bf92550" type="watchface" name="@Strings.AppName" entry="SummitApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="4.2.0">
+  <iq:products><iq:product id="fr255"/></iq:products>
+  <iq:permissions><iq:uses-permission id="Background"/><iq:uses-permission id="Communications"/><iq:uses-permission id="ComplicationSubscriber"/></iq:permissions>
+  <iq:languages><iq:language>eng</iq:language><iq:language>zhs</iq:language></iq:languages>
+  <iq:barrels/>
+ </iq:application>
+</iq:manifest>

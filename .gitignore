@@ -1,0 +1,12 @@
+bin/
+.local/
+*.der
+*.pem
+*.prg
+*.iq
+*.debug.xml
+.vscode/settings.json
+
+resources/fonts/*.png
+resources/fonts/*.fnt
+__pycache__/
